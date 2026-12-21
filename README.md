@@ -60,6 +60,6 @@ Sistem Informasi Bursa Kerja Lokal, Pemetaan Kebutuhan Tenaga Kerja, dan Pelatih
 ## Akun Demo (Data Dummy)
 | Peran | URL Login | Email | Password |
 | :--- | :--- | :--- | :--- |
-| Admin | `/admin/login` | `admin@bursakerjapalopo.test` | `AdminPalopo123!` |
+| Admin | `/admin/login` | `admin@bursakerjapalopo.com` | `AdminPalopo123!` |
 | Perusahaan | `/perusahaan/login` | `perusahaan@gmail.com` | `123456789` |
 | Pelamar | `/pelamar/login` | `pencarikerja@gmail.com` | `PelamarDemo123!` |
